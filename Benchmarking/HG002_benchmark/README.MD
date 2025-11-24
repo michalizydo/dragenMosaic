@@ -6,4 +6,10 @@ Commands and scripts used to perform HG002 benchmark for Scalable and comprehens
   samtools sort -n -@24 -o hg002_illumina.80x.name.bam hg002_illumina.80x.bam
   samtools index hg002_illumina.80x.name.bam 
 
-2. Alignment was split per-chromosome
+2. After downsampling, the reads were extracted and realigned with BWA-MEM2:
+  samtools fastq -@24 -n \
+      -1 hg002_illumina.80x.name.R1.fastq.gz \
+      -2 hg002_illumina.80x.name.R2.fastq.gz \
+      -0 /dev/null -s /dev/null \
+      hg002_illumina.80x.name.bam
+  bwa-mem2 mem -t 16 -v 2 -T 20 -a -Y grch38_genome_mainchrs_bwa.fa -K 10000000  -R "@RG\\tID:lib1\\tLB:lib1\\tSM:HG002\\tPL:illumina\\tPU:unit1" hg002_illumina.80x.name.R1.fastq.gz hg002_illumina.80x.name.R2.fastq.gz | samtools view -@16 -b | samtools sort -@16 -o hg002_illumina.80x.name.realigned.bam
