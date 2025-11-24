@@ -99,7 +99,10 @@ grep -v artifact
       zgrep -v "MFtag=NA" renamed.vcf.gz | bgzip -c > renamed.filtered.vcf.gz
       ```
 
-17. **RTGtools v3.12.1** was used to compare each caller’s results with the GIAB truthset:
+17. **DRAGEN**
+   
+
+18. **RTGtools v3.12.1** was used to compare each caller’s results with the GIAB truthset:
 
     ```bash
     rtgtool vcfeval --ref-overlap -b <truthset.vcf.gz> --bed-regions <truthset.bed> -c <input_vcf.gz> -t <reference_genome.sdf>  -o <output_dir> --squash-ploidy
