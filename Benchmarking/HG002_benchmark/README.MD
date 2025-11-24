@@ -67,6 +67,9 @@
 
 11. **Filtering out variants predicted to be artifacts**
     GNU grep was used to remove variants classified as artifacts for the final callset (caller-specific filters).
+```
+grep -v artifact
+```
 
 12. **mkMFhelp.sh** was used to create MosaicForecast helper files.
 
