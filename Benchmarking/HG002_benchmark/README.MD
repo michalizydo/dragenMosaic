@@ -101,8 +101,9 @@ grep -v artifact
 
 17. **DRAGEN**
    
+18. DeepSomatic was ran using RunDS.sh script
 
-18. **RTGtools v3.12.1** was used to compare each caller’s results with the GIAB truthset:
+19. **RTGtools v3.12.1** was used to compare each caller’s results with the GIAB truthset:
 
     ```bash
     rtgtool vcfeval --ref-overlap -b <truthset.vcf.gz> --bed-regions <truthset.bed> -c <input_vcf.gz> -t <reference_genome.sdf>  -o <output_dir> --squash-ploidy
