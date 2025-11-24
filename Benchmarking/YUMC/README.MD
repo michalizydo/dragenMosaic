@@ -1,4 +1,4 @@
-1. **YUMC cell mixture data was downloaded from Sequence Read Archive using fasterq-dump, a part of sra-tools, from bioproject PRJNA758606**
+**1.YUMC cell mixture data was downloaded from Sequence Read Archive using fasterq-dump, a part of sra-tools, from bioproject PRJNA758606**
 
 To help with the download and conversion of the data to fastq.gz format, download.sh was used:
 
