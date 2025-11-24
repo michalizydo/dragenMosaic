@@ -14,9 +14,9 @@
 2. **Extracting reads and realigning with BWA-MEM2**
 
    ```bash
-   samtools fastq -@ 24 -n      -1 hg002_illumina.80x.name.R1.fastq.gz      -2 hg002_illumina.80x.name.R2.fastq.gz      -0 /dev/null -s /dev/null      hg002_illumina.80x.name.bam
+   samtools fastq -@ 24 -n -1 hg002_illumina.80x.name.R1.fastq.gz -2 hg002_illumina.80x.name.R2.fastq.gz -0 /dev/null -s /dev/null  hg002_illumina.80x.name.bam
 
-   bwa-mem2 mem -t 16 -v 2 -T 20 -a -Y grch38_genome_mainchrs_bwa.fa -K 10000000      -R "@RG\tID:lib1\tLB:lib1\tSM:HG002\tPL:illumina\tPU:unit1"      hg002_illumina.80x.name.R1.fastq.gz      hg002_illumina.80x.name.R2.fastq.gz    | samtools view -@ 16 -b    | samtools sort -@ 16 -o hg002_illumina.80x.name.realigned.bam
+   bwa-mem2 mem -t 16 -v 2 -T 20 -a -Y grch38_genome_mainchrs_bwa.fa -K 10000000 -R "@RG\tID:lib1\tLB:lib1\tSM:HG002\tPL:illumina\tPU:unit1" hg002_illumina.80x.name.R1.fastq.gz hg002_illumina.80x.name.R2.fastq.gz | samtools view -@ 16 -b | samtools sort -@ 16 -o hg002_illumina.80x.name.realigned.bam
    ```
 
    grch38_genome_mainchrs_bwa.fa is the GRCh38 human genome reference containing only the main chromosome assemblies, with all alternative contigs, unplaced scaffolds, and decoy sequences removed.
@@ -27,7 +27,7 @@
    njobs=8  # max concurrent jobs
 
    for chr in $(samtools idxstats hg002_illumina.80x.name.realigned.bam | cut -f1 | grep -v '\*'); do
-     samtools view -@ 3 -b hg002_illumina.80x.name.realigned.bam "$chr"        -o "hg002_illumina.80x.name.realigned.${chr}.bam" &
+     samtools view -@ 3 -b hg002_illumina.80x.name.realigned.bam "$chr" -o "hg002_illumina.80x.name.realigned.${chr}.bam" &
      (( $(jobs -r | wc -l) >= njobs )) && wait -n
    done
 
@@ -46,7 +46,7 @@
 5. **Running Mutect2 (GATK v4.2.5.0) on per-chromosome BAMs (all alignments)**
 
    ```bash
-   java -jar gatk-package-4.2.5.0-local.jar Mutect2      -R grch38_genome_mainchrs_bwa.fa      -I <input>      -O <output>
+   java -jar gatk-package-4.2.5.0-local.jar Mutect2 -R grch38_genome_mainchrs_bwa.fa  -I <input>  -O <output>
    ```
 
 6. **mkfiles_dm.sh** was used to create helper files for DeepMosaic.
@@ -99,5 +99,5 @@
 17. **RTGtools v3.12.1** was used to compare each caller’s results with the GIAB truthset:
 
     ```bash
-    rtgtool vcfeval       --ref-overlap       -b <truthset.vcf.gz>       --bed-regions <truthset.bed>       -c <input_vcf.gz>       -t <reference_genome.sdf>       -o <output_dir>       --squash-ploidy
+    rtgtool vcfeval --ref-overlap -b <truthset.vcf.gz> --bed-regions <truthset.bed> -c <input_vcf.gz> -t <reference_genome.sdf>  -o <output_dir> --squash-ploidy
     ```
