@@ -90,7 +90,11 @@ grep -v artifact
    
 18. DeepSomatic was ran using RunDS.sh script following the instructions in the DeepSomatic repository
 
-19. **RTGtools v3.12.1** was used to compare each caller’s results with the GIAB truthset:
+19. mkbed.sh was used in conjunction with Positive_controls_hc.vcf, Negative_controls_nonvariant.vcf.gz, Negative_controls_germline.vcf from the original benchmark publication (10.1038/s41592-023-02043-2) available via its methods/github. For additional filtering target regions file for the Agilent SureSelect Human All Exon V6 capture kit was used (available at https://github.com/AstraZeneca-NGS/reference_data/)
+
+20. mktruthvcf.sh was used in conjunction with Positive_controls_hc.vcf from the original benchmark publication (10.1038/s41592-023-02043-2), to create variant truthsets for each tested cell-line mixture.
+
+21. **RTGtools v3.12.1** was used to compare each caller’s results with the GIAB truthset:
 
     ```bash
     rtgtool vcfeval --ref-overlap -b <truthset.vcf.gz> --bed-regions <truthset.bed> -c <input_vcf.gz> -t <reference_genome.sdf>  -o <output_dir> --squash-ploidy
