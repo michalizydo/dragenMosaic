@@ -43,4 +43,23 @@ Commands and scripts used to perform HG002 benchmark for Scalable and comprehens
 
 11. GNU GREP was used to filter out variants predicted to be artifacts for final classification.
 
-12. 
+12. mkMFhelp.sh script was used to create MosaicForecast helper files.
+
+13. mosaicForecast_step2.sh was ran to create MosaicForecast features extracted, according to instructions on their github.
+
+14. mosaicForecast_step3.sh was ran to perform mosaicism prediction, according to instructions on their github.
+
+15. addMFtag.py was used to insert MosaicForecast predictions as a tag into the Mutect2 VCFs.
+
+16. Filtering MosaicForecast tags: removing malformed tag "low-confidence:extra-high-coverage": sed 's/;low-confidence:extra-high-coverage//g' 6g) rename samples: bcftools reheader -s rename.txt -o renamed.vcf.gz original.vcf.gz 6h) remove non-classified calls: grep -v MFtag=NA | bgzip -c
+
+17. RTGtools v 3.12.1 used to compare results for each caller with the GIAB truthset:
+
+  rtgtool vcfeval \
+  	--ref-overlap \
+  	-b <truthset> \
+  	--bed-regions <truthset_bed>  \
+  	-c <input_vcf> \
+  	-t <reference_genome.sdf> \
+  	-o <output_dir> \
+  	--squash-ploidy
