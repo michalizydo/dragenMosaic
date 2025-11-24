@@ -101,7 +101,7 @@ grep -v artifact
 
 17. **DRAGEN**
    
-18. DeepSomatic was ran using RunDS.sh script
+18. DeepSomatic was ran using RunDS.sh script following the instructions in the DeepSomatic repository
 
 19. **RTGtools v3.12.1** was used to compare each caller’s results with the GIAB truthset:
 
