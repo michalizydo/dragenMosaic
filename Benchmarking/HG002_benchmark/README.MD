@@ -73,9 +73,9 @@ grep -v artifact
 
 12. **mkMFhelp.sh** was used to create MosaicForecast helper files.
 
-13. **mosaicForecast_step2.sh** was run to extract MosaicForecast features, following the instructions in the MosaicForecast GitHub repository.
+13. **mosaicForecast_step1.sh** was run to extract MosaicForecast features, following the instructions in the MosaicForecast GitHub repository.
 
-14. **mosaicForecast_step3.sh** was run to perform MosaicForecast mosaicism prediction, following the instructions in the MosaicForecast GitHub repository.
+14. **mosaicForecast_step2.sh** was run to perform MosaicForecast mosaicism prediction, following the instructions in the MosaicForecast GitHub repository.
 
 15. **addMFtag.py** was used to insert MosaicForecast predictions as an INFO tag into the Mutect2 VCFs.
 
