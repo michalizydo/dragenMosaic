@@ -2,7 +2,7 @@
 Somatic variant benchmark generation and evaluations
 =====================================================
 
-This repository contains all the analysis details of the somatic benchmark set generation and the evaluation on that benchmark in addition to [GIAB mosaic benchmark]{https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/AshkenazimTrio/HG002_NA24385_son/mosaic_v1.00/GRCh38/SNV/} and YUCM exome somatic benchmark. We utilized DRAGEN for scalable somatic variant calling and evaluated its performance by comparing it with other tools, including MosaicForecast (https://github.com/parklab/MosaicForecast), DeepMosaic (https://github.com/XiaoxuYangLab/DeepMosaic), and DeepSomatic (https://github.com/google/deepsomatic).
+This repository contains all the analysis details of the somatic benchmark set generation and the evaluation on that benchmark in addition to [GIAB mosaic benchmark](https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/AshkenazimTrio/HG002_NA24385_son/mosaic_v1.00/GRCh38/SNV/) and YUCM exome somatic benchmark. We utilized DRAGEN for scalable somatic variant calling and evaluated its performance by comparing it with other tools, including [MosaicForecast](https://github.com/parklab/MosaicForecast), [DeepMosaic](https://github.com/XiaoxuYangLab/DeepMosaic), and [DeepSomatic](https://github.com/google/deepsomatic).
 
 Files and directories
 =====================
