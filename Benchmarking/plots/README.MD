@@ -8,3 +8,7 @@ python mkplot2.py
 2. True-positive counts are plotted with plottp.py script (input for this script is the results of rtgtools vcfevel analyses of HG002, summary.txt files, defined in lines 23-29, with formatting in 13-19)
 
 python plottp.py
+
+3. YUMC sensitivity and FP VAF are generated with genplot_yumc.py, with parameters in lines 12-16:
+
+python genplot_yumc.py
