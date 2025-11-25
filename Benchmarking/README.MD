@@ -1,4 +1,4 @@
-Benchmarking DRAGEN and other mosaic callers.
+## Benchmarking DRAGEN and other mosaic callers.
 
 This repository contains code and workflows for benchmarking mosaic variant callers on deep whole-genome sequencing data, 
 comparing DRAGEN against tools such as MosaicForecast, DeepMosaic, and DeepSomatic
