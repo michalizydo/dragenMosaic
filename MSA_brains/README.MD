@@ -49,3 +49,11 @@ Rscript vaf_by_tissue.R input.vcf[.gz] output_base.png [box|violin]
 12. To generate mosaic variant density heatmap across brains, plotVAF.py is used (--max-bulk-vaf 0.15 parameter is used to ignore bcftools merge artifacts producing rare outliers):
 
 python plotVAF.py <input_vcf1> <input_vcf2> --n-bulks bulk_samples_vcf1 bulk_samples_vcf2 --max-bulk-vaf 0.15 --png-out <output>
+
+13. spectra_v2.R is used to generate SBS similarity spectra, defining input and output in lines 21 and 22 of the script:
+
+Rscript spectra_v2.R
+
+14. cosine.R is used to calculate cosine similarity between SBS spectra and generate similarity heatmap, defining input and output in lines 15 and 16 of the script.
+
+Rscript cosine.R
