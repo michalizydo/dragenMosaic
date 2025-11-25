@@ -30,11 +30,13 @@ bcftools merge -o <output.vcf.gz> --force-samples --threads 6 <bulk.region1.MOSA
 
 python plot_perbrain_sc.py <vcf_merged_bulk_sc>
 
-9. Collective breakdown and upset plot between variants across a number of brain regions are generated with upset.py (for germline variants) or upset_mosaic.py (for mosaic variants):
+9. Collective breakdown and upset plot between variants across a number of brain regions are generated with upset.py (for germline variants) or upset_mosaic.py (for mosaic variants). Additionally, to generate bulk-only upset plots across the brains, R_upset.R script is used (from a bcftools merge output of all bulk brain data: bcftools merge --force-samples -o <output.vcf.gz> <brain1.bulk.mosaic.vcf.gz> <brain2.bulk.mosaic.vcf.gz>...):
 
 germline: python upset.py
 
 mosaic: python upset_mosaic.py
+
+Rscript R_upset.R input.vcf.gz output.png
 
 10. To generate correlation plot between mosaic variant count and their VAF, vaf_corr.py is used (parameters can be tweaked inside the script, by default locked to the brains analysed)
 
