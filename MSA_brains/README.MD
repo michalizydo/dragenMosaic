@@ -35,3 +35,11 @@ python plot_perbrain_sc.py <vcf_merged_bulk_sc>
 germline: python upset.py
 
 mosaic: python upset_mosaic.py
+
+10. To generate correlation plot between mosaic variant count and their VAF, vaf_corr.py is used (parameters can be tweaked inside the script, by default locked to the brains analysed)
+
+python vaf_corr.py
+
+11. vaf_by_tissue.R is used to plot VAF distribution of mosaic variants in relation to their presence of one or multiple analysed brain regions.
+
+Rscript vaf_by_tissue.R input.vcf[.gz] output_base.png [box|violin]
