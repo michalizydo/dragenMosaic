@@ -3,7 +3,7 @@ Somatic variant benchmark generation and evaluations
 =====================================================
 This repository provides a complete, end-to-end description of how the somatic benchmark sets were generated and how DRAGEN somatic calls were rigorously evaluated against those benchmarks. It includes the full workflow used to create the HapMap-mix somatic benchmark, as well as comparative evaluations using the [GIAB mosaic benchmark](https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/AshkenazimTrio/HG002_NA24385_son/mosaic_v1.00/GRCh38/SNV/) and the YUCM exome somatic benchmark.
 
-A central focus of this repository is the construction of high-confidence somatic variant benchmark datasets and the assessment of DRAGEN’s scalable somatic variant calling performance. We benchmark DRAGEN extensively and compare its accuracy and sensitivity against other leading tools, including [MosaicForecast](https://github.com/parklab/MosaicForecast), [DeepMosaic](https://github.com/XiaoxuYangLab/DeepMosaic), and [DeepSomatic](https://github.com/google/deepsomatic).
+A central focus of this repository is the construction of high-confidence somatic variant benchmark datasets and the assessment of DRAGEN’s scalable somatic variant calling performance. We benchmark [DRAGEN](https://www.illumina.com/products/by-type/informatics-products/dragen-secondary-analysis.html) extensively and compare its accuracy and sensitivity against other leading tools, including [MosaicForecast](https://github.com/parklab/MosaicForecast), [DeepMosaic](https://github.com/XiaoxuYangLab/DeepMosaic), and [DeepSomatic](https://github.com/google/deepsomatic).
 
 
 Files and directories
