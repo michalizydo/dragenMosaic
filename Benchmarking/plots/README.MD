@@ -12,3 +12,7 @@ python plottp.py
 3. YUMC sensitivity and FP VAF are generated with genplot_yumc.py, with parameters in lines 12-16:
 
 python genplot_yumc.py
+
+4. COLO829 DRAGEN HS 500x performance figure was plotted with plotcolo.py (with results from rtg_tools for relevant VAF bins inserted in lines 10-13):
+
+python plotcolo.py
