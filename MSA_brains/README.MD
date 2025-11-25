@@ -45,3 +45,7 @@ python vaf_corr.py
 11. vaf_by_tissue.R is used to plot VAF distribution of mosaic variants in relation to their presence of one or multiple analysed brain regions.
 
 Rscript vaf_by_tissue.R input.vcf[.gz] output_base.png [box|violin]
+
+12. To generate mosaic variant density heatmap across brains, plotVAF.py is used (--max-bulk-vaf 0.15 parameter is used to ignore bcftools merge artifacts producing rare outliers):
+
+python plotVAF.py <input_vcf1> <input_vcf2> --n-bulks bulk_samples_vcf1 bulk_samples_vcf2 --max-bulk-vaf 0.15 --png-out <output>
