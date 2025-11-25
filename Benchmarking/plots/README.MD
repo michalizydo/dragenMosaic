@@ -1,4 +1,4 @@
-## Commands and scripts used for HG002 and cell-line benchmarking
+## Commands and scripts used for various plots generation
 
 1. `mkplot2.py` is used to create HG002 plots: false-positive (FP) counts and FP VAF distributions. Input and formatting parameters are specified in lines 15–36 of the script:
 
