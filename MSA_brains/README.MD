@@ -7,3 +7,21 @@ Germline:  bcftools view -i FMT/AF[0]>0.15 -Oz -o <output.germline.vcf.gz> input
 Mosaic: bcftools view -i FMT/AF[0]<=0.15 -Oz -o <output.mosaic.vcf.gz> input.vcf.gz
 
 Since majority of the variants, especially mosaic ones were flagged by DRAGEN for low depth, no PASS filtering was applied.
+
+3. Bulk files for germline calls were merged with corresponding forced bulk calls on single cells, for per-region brain analyses:
+bcftools merge -o <output.vcf.gz> --force-samples --threads 6 <bulk.region.GERMLINE.vcf.gz> <sc1.vcf.gz> <sc2.vcf.gz> ....
+
+4. For collective analysis, all bulk germline calls and single cell forced calls were merged together.
+
+bcftools merge -o <output.vcf.gz> --force-samples --threads 6 <bulk.region1.GERMLINE.vcf.gz> <bulk.region2.GERMLINE.vcf.gz> ... <sc1.region1.vcf.gz> <sc2.region1.vcf.gz> .... <sc1.region2.vcf.gz> <sc2.region2.vcf.gz>....
+
+5. Similarly, bulk files for mosaic calls were merged with corresponding forced bulk calls on single cells, for per-region brain analyses. Additionally, corresponding bulk calls were merged:
+bcftools merge -o <output.vcf.gz> --force-samples --threads 6 <bulk.region.MOSAIC.vcf.gz> <sc1.vcf.gz> <sc2.vcf.gz> .... <bulk.region.GERMLINE.vcf.gz>
+ 
+6. For collective analysis, all bulk germline calls and single cell forced calls were merged together.
+
+bcftools merge -o <output.vcf.gz> --force-samples --threads 6 <bulk.region1.GERMLINE.vcf.gz> <bulk.region2.GERMLINE.vcf.gz> ... <sc1.region1.vcf.gz> <sc2.region1.vcf.gz> .... <sc1.region2.vcf.gz> <sc2.region2.vcf.gz>....
+
+7. For mosaic collective analysis, all bulk mosaic calls and single cell forced calls were merged together, with corresponding germline calls added .
+
+bcftools merge -o <output.vcf.gz> --force-samples --threads 6 <bulk.region1.MOSAIC.vcf.gz> <bulk.region2.MOSAIC.vcf.gz> ... <sc1.region1.vcf.gz> <sc2.region1.vcf.gz> .... <sc1.region2.vcf.gz> <sc2.region2.vcf.gz>.... <bulk.region1.GERMLINE.vcf.gz> <bulk.region2.GERMLINE.vcf.gz>...
