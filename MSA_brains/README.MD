@@ -25,3 +25,13 @@ bcftools merge -o <output.vcf.gz> --force-samples --threads 6 <bulk.region1.GERM
 7. For mosaic collective analysis, all bulk mosaic calls and single cell forced calls were merged together, with corresponding germline calls added .
 
 bcftools merge -o <output.vcf.gz> --force-samples --threads 6 <bulk.region1.MOSAIC.vcf.gz> <bulk.region2.MOSAIC.vcf.gz> ... <sc1.region1.vcf.gz> <sc2.region1.vcf.gz> .... <sc1.region2.vcf.gz> <sc2.region2.vcf.gz>.... <bulk.region1.GERMLINE.vcf.gz> <bulk.region2.GERMLINE.vcf.gz>...
+
+8. Per-region breakdown of variants and visualisations is generated with plot_perbrain_sc.py.
+
+python plot_perbrain_sc.py <vcf_merged_bulk_sc>
+
+9. Collective breakdown and upset plot between variants across a number of brain regions are generated with upset.py (for germline variants) or upset_mosaic.py (for mosaic variants):
+
+germline: python upset.py
+
+mosaic: python upset_mosaic.py
