@@ -1,7 +1,7 @@
 ## Building a personalized pangenome 
 
 
-We used the haplotype-resolved diploid assemblies to generate the personalized pangenome references. The [DRAGEN(v4.3.6) Pangenome VCF Builder App]{https://www.illumina.com/products/by-type/informatics-products/basespace-sequence-hub/apps/dragen-pangenome-vcf-builder.html} takes the haplotype assemblies and GRCh38 reference as inputs and then generates a VCF file that contains the assembly-based SNV calls. This output VCF file is used in [DRAGEN(v4.3.6) Pangenome Reference Builder App]{https://www.illumina.com/products/by-type/informatics-products/basespace-sequence-hub/apps/dragen-multigenome-reference-builder.html} to construct the personalized pangenome.
+We used the haplotype-resolved diploid assemblies to generate the personalized pangenome references. The [DRAGEN Pangenome VCF Builder App]{https://www.illumina.com/products/by-type/informatics-products/basespace-sequence-hub/apps/dragen-pangenome-vcf-builder.html} takes the haplotype assemblies and GRCh38 reference as inputs and then generates a VCF file that contains the assembly-based SNV calls. This output VCF file is used in [DRAGEN(v4.3.6) Pangenome Reference Builder App]{https://www.illumina.com/products/by-type/informatics-products/basespace-sequence-hub/apps/dragen-multigenome-reference-builder.html} to construct the personalized pangenome.
 
 ### Assemblies used
 
