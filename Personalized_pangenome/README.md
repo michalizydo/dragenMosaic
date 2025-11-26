@@ -5,6 +5,10 @@ We used the haplotype-resolved diploid assemblies to generate the personalized p
 
 ### Assemblies used
 
-- HG002 cell line: T2T Q100 assemblies
+- HG002 cell line: T2T Q100 assemblies [HPRC](https://github.com/human-pangenomics/hprc_intermediate_assembly/blob/main/data_tables/assemblies_release2_v1.0.index.csv)
 - HG002 blood: Assemblies generated using PacBio HiFi sequences with [HiFiasm(v0.25.0-r726)](https://github.com/chhylp123/hifiasm) assembly tool
 - Blood tissues of three individuals from fertility clinic: Assemblies generated using PacBio HiFi sequences with HiFiasm
+
+### Files
+- generate_pangenome.cmd: DRAGEN commands used for generating personalized pangenome
+- run_dragen_with_personalized_pangenome.cmd: DRAGEN commands to run DRAGEN with personalized pangenome
