@@ -100,6 +100,7 @@ grep -v artifact
       ```
 
 17. **DRAGEN**
+DRAGEN runs were executed as per standard workflow.
    
 18. DeepSomatic was ran using RunDS.sh script following the instructions in the DeepSomatic repository
 
