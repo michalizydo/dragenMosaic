@@ -6,5 +6,5 @@ We used the haplotype-resolved diploid assemblies to generate the personalized p
 ### Assemblies used
 
 - HG002 cell line: T2T Q100 assemblies
-- HG002 blood: Assemblies generated using PacBio HiFi sequences with [HiFiasm(v0.25.0-r726)] {https://github.com/chhylp123/hifiasm} assembly tool
+- HG002 blood: Assemblies generated using PacBio HiFi sequences with [HiFiasm(v0.25.0-r726)]{https://github.com/chhylp123/hifiasm} assembly tool
 - Blood tissues of three individuals from fertility clinic: Assemblies generated using PacBio HiFi sequences with HiFiasm
