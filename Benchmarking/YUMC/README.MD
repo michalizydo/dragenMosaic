@@ -86,7 +86,9 @@ grep -v artifact
       zgrep -v "MFtag=NA" renamed.vcf.gz | bgzip -c > renamed.filtered.vcf.gz
       ```
 
-17. **DRAGEN**
+17. **DRAGEN**  
+  
+DRAGEN runs were executed as per standard workflow.
    
 18. DeepSomatic was ran using RunDS.sh script following the instructions in the DeepSomatic repository
 
