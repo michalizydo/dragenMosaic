@@ -43,8 +43,8 @@ Use this quickstart to get up and running.
    ```
    - Read this file first to understand:
      - The HapMap mix design
-     - Which GIAB truth sets and regions are used
-     - How the benchmark files are structured and where outputs are written
+     - Which GIAB truth sets and regions are used?
+     - How the benchmark files are structured and where outputs are written?
 
 3. **Make the benchmark script executable**
 
