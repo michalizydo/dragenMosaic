@@ -33,10 +33,10 @@ cd dragenMosaic/HapMap_Mix_Benchmark
 ```
 2. Review the README
 
-The detailed description of the benchmark generation is in the README:
-
-HapMap_Mix_Benchmark/README.md
-
+   The detailed description of the benchmark generation is in the README:
+   ```bash
+   HapMap_Mix_Benchmark/README.md
+   ```
 Direct link:
 https://github.com/michalizydo/dragenMosaic/blob/main/HapMap_Mix_Benchmark/README.md
 
