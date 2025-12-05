@@ -26,12 +26,12 @@ This repository provides a mosaic variant benchmark dataset generated from a Hap
 
 Use this quickstart to get up and running.
 
-1. Clone the repository
+1. **Clone the repository**
    ```bash
    git clone https://github.com/michalizydo/dragenMosaic.git
    cd dragenMosaic/HapMap_Mix_Benchmark
    ```
-2. Review the README
+2. **Review the README**
 
    - The detailed description of the benchmark generation is in the README:
    ```bash
@@ -46,47 +46,47 @@ Use this quickstart to get up and running.
      - Which GIAB truth sets and regions are used
      - How the benchmark files are structured and where outputs are written
 
-3. Make the benchmark script executable
+3. **Make the benchmark script executable**
 
-The script script_benchmark.sh contains all commands and downloadable links to the GIAB benchmark sets and high-confidence regions.
-chmod +x script_benchmark.sh
+   - The script script_benchmark.sh contains all commands and downloadable links to the GIAB benchmark sets and high-confidence regions.
+   ```bash
+   chmod +x script_benchmark.sh
+   ```
+   - You can inspect it to see exactly which files are downloaded and how they are combined:
+   ```bash
+   less script_benchmark.sh
+   ```
+   - Script link for reference:
+   ```bash
+   https://github.com/michalizydo/dragenMosaic/blob/main/HapMap_Mix_Benchmark/script_benchmark.sh
+   ```
 
-You can inspect it to see exactly which files are downloaded and how they are combined:
-less script_benchmark.sh
+4. **Run the benchmark generation script**
+   From inside HapMap_Mix_Benchmark, run:
+   ```bash
+   ./script_benchmark.sh
+   ```
+   This will:
+     - Download the individual GIAB small variant benchmark VCFs for HG001, HG002, HG003
+     - Download their high-confidence benchmark region BED files
+     - Prepare the files needed to construct the HapMap mixture–based mosaic benchmark dataset
+     - Depending on your environment, you may need basic Unix tools (e.g. bash, wget/curl) and standard genomics utilities (e.g. bcftools, bedtools) if they are used inside the script.
 
-Script link for reference:
-https://github.com/michalizydo/dragenMosaic/blob/main/HapMap_Mix_Benchmark/script_benchmark.sh
+5. **Use the resulting benchmark dataset**
 
-4. Run the benchmark generation script
-From inside HapMap_Mix_Benchmark, run:
-./script_benchmark.sh
+   Once the script completes, you will have a set of benchmark files suitable for:
+   - Mosaic / somatic variant calling evaluation
+   - Comparing DRAGEN mosaic calls (or any other mosaic caller) against a curated benchmark
+   - Calculating metrics such as sensitivity, precision, and F1 within the high-confidence regions of the GIAB samples
 
-This will:
-- Download the individual GIAB small variant benchmark VCFs for HG001, HG002, HG003
-- Download their high-confidence benchmark region BED files
-- Prepare the files needed to construct the HapMap mixture–based mosaic benchmark dataset
-- Depending on your environment, you may need basic Unix tools (e.g. bash, wget/curl) and standard genomics utilities (e.g. bcftools, bedtools) if they are used inside the script.
+   Refer back to the README.md for:
+   - Exact paths and file names of the generated benchmark VCFs/BEDs
+   - Any recommended commands or example pipelines for evaluating mosaic calls against this benchmark
 
-5. Use the resulting benchmark dataset
+6. **Reproducibility and customization**
 
-Once the script completes, you will have a set of benchmark files suitable for:
-Mosaic / somatic variant calling evaluation
-Comparing DRAGEN mosaic calls (or any other mosaic caller) against a curated benchmark
-Calculating metrics such as sensitivity, precision, and F1 within the high-confidence regions of the GIAB samples
-
-Refer back to the README.md for:
-
-Exact paths and file names of the generated benchmark VCFs/BEDs
-Any recommended commands or example pipelines for evaluating mosaic calls against this benchmark
-
-6. Reproducibility and customization
-
-If you want to:
-
-Change download locations
-
-Use a different output directory
-
-Integrate the benchmark into your own pipeline
-
-you can edit script_benchmark.sh accordingly and re-run it. Keeping the script under version control ensures your benchmark generation steps are fully reproducible.
+   If you want to:
+   - Change download locations
+   - Use a different output directory
+   - Integrate the benchmark into your own pipeline
+   - you can edit script_benchmark.sh accordingly and re-run it. Keeping the script under version control ensures your benchmark generation steps are fully reproducible.
