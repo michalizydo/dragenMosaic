@@ -19,7 +19,7 @@ The following directories contain all the detailed analysis used in the paper
 
 HapMapMix quick start guide
 ============================
-This repository provides a mosaic variant benchmark dataset generated from a HapMap mixture of three GIAB samples: HG001, HG002, and HG003. The HapMap_Mix_Benchmark folder contains:
+This repository provides a mosaic variant benchmark dataset generated from a HapMap mixture of three GIAB samples: ```HG001```, ```HG002```, and ```HG003```. The ```HapMap_Mix_Benchmark``` folder contains:
 - A shell script that downloads the GIAB genome-wide small variant benchmark sets for each sample
 - The corresponding high-confidence benchmark regions
 - Instructions on how these are combined to create the HapMap mix–based mosaic benchmark
