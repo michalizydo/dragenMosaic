@@ -70,7 +70,7 @@ Use this quickstart to get up and running.
      - Download the individual GIAB small variant benchmark VCFs for HG001, HG002, HG003
      - Download their high-confidence benchmark region BED files
      - Prepare the files needed to construct the HapMap mixture–based mosaic benchmark dataset
-     - Depending on your environment, you may need basic Unix tools (e.g. bash, wget/curl) and standard genomics utilities (e.g. bcftools, bedtools) if they are used inside the script.
+     - Depending on your environment, you may need basic Unix tools (e.g. ```bash```, ```wget/curl```) and standard genomics utilities (e.g. ```bcftools```, ```bedtools```) if they are used inside the script.
 
 5. **Use the resulting benchmark dataset**
 
