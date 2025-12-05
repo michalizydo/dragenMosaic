@@ -13,8 +13,9 @@ The following directories contain all the detailed analysis used in the paper
 
 - **HapMap_Mix_Benchmark:** Detailed documentation of the benchmark dataset generation for HapMap mixture experiments involving the HG001, HG002, and HG005 samples.
 - **Benchmarking:** Contains all scripts, instructions, and workflows related to benchmark evaluations, including comparisons of DRAGEN with other somatic variant callers.
-\t\t\t Subdirectory 
 - **MSA_brains:** Somatic analysis of MSA brain samples integrating single-cell sequencing and WGS bulk datasets. This folder includes every analysis step and script used.
 - **README.md:** A high-level overview of the repository structure and its components.
   
 
+HapMapMix quick start guide
+=====================
