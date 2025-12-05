@@ -48,7 +48,7 @@ Use this quickstart to get up and running.
 
 3. **Make the benchmark script executable**
 
-   - The script script_benchmark.sh contains all commands and downloadable links to the GIAB benchmark sets and high-confidence regions.
+   - The script ```script_benchmark.sh``` contains all commands and downloadable links to the GIAB benchmark sets and high-confidence regions.
    ```bash
    chmod +x script_benchmark.sh
    ```
@@ -67,8 +67,8 @@ Use this quickstart to get up and running.
    ./script_benchmark.sh
    ```
    This will:
-     - Download the individual GIAB small variant benchmark VCFs for HG001, HG002, HG003
-     - Download their high-confidence benchmark region BED files
+     - Download the individual GIAB small variant benchmark ```VCF```s for ```HG001```, ```HG002```, ```HG003```
+     - Download their high-confidence benchmark region ```BED``` files
      - Prepare the files needed to construct the HapMap mixture–based mosaic benchmark dataset
      - Depending on your environment, you may need basic Unix tools (e.g. ```bash```, ```wget/curl```) and standard genomics utilities (e.g. ```bcftools```, ```bedtools```) if they are used inside the script.
 
@@ -80,7 +80,7 @@ Use this quickstart to get up and running.
    - Calculating metrics such as ```sensitivity```, ```precision```, and ``F-measure``` within the high-confidence regions of the GIAB samples
 
    Refer back to the README.md for:
-   - Exact paths and file names of the generated benchmark VCFs/BEDs
+   - Exact paths and file names of the generated benchmark ```VCF```s/```BED```s
    - Any recommended commands or example pipelines for evaluating mosaic calls against this benchmark
 
 6. **Reproducibility and customization**
