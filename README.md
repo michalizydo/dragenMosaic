@@ -27,10 +27,10 @@ This repository provides a mosaic variant benchmark dataset generated from a Hap
 Use this quickstart to get up and running.
 
 1. Clone the repository
-
+```bash
 git clone https://github.com/michalizydo/dragenMosaic.git
 cd dragenMosaic/HapMap_Mix_Benchmark
-
+```
 2. Review the README
 
 The detailed description of the benchmark generation is in the README:
