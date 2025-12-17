@@ -1,14 +1,14 @@
 # This script counts the MOSAIC benchmark variants based on the GTs of HG001 and HG002
 # It takes the benchmark VCF i.e. benchmark_HG001_02_05.vcf.gz and generates the following output
-# Count	HG001	HG002
-# 728016	./.	0/1
-# 691317	0/1	./.
-# 325334	0/1	0/1
-# 114508	1/1	0/1
-# 103556	0/1	1/1
-# 97750	1/1	./.
-# 91409	./.	1/1
-# 84770	1/1	1/1
+# Count	  HG001	 HG002
+# 728016	./.	   0/1
+# 691317	0/1	   ./.
+# 325334	0/1	   0/1
+# 114508	1/1	   0/1
+# 103556	0/1	   1/1
+# 97750	  1/1	   ./.
+# 91409	  ./.	   1/1
+# 84770	  1/1	   1/1
 
 {
   printf "Count\tHG001\tHG002\n"
