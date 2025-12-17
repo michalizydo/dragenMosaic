@@ -17,6 +17,7 @@ All steps are semi-automated in a script file.
 - script_benchmark.sh - script that creates the benchmark set and high confidence bed file
 - annotate.py  - an annotation script used in the above script to make a merged sample column 
 - The benchmark VCF and high confidence BED regions are available here https://zenodo.org/uploads/17663037
+- count_GT.sh - This script generates the count of benchmark variants based on GTs of HG001 and HG002
   
 Details
 =======
