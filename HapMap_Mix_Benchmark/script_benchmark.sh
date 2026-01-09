@@ -1,4 +1,6 @@
 #!/bin/bash
+# This script generates the HapMap mix benchmark set by combining the GIAB benchmark datasets for HG005, HG001 and HG002
+# The final benchmark VCF file contains the germline as well as mosaic variants. The mosaic variants are tagged at MOSAIC
 
 #Download the GIAB VCF and BED (skip these steps if already downlaoded)
 wget https://ftp-trace.ncbi.nlm.nih.gov/giab/ftp/release/NA12878_HG001/NISTv4.2.1/GRCh38/HG001_GRCh38_1_22_v4.2.1_benchmark.vcf.gz
