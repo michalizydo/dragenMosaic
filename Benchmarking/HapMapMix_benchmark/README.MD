@@ -109,3 +109,11 @@ DRAGEN runs were executed as per standard workflow.
     ```bash
     rtgtool vcfeval --ref-overlap -b benchmark_HG001_02_05.vcf.gz --bed-regions GIAB_highconfidence_HG001_02_05.bed -c <input_vcf.gz> -t grch38_genome_mainchrs_bwa.sdf  -o <output_dir> --squash-ploidy
     ```
+
+## VAF bin based MOSAIC call evaluations for HapMap Mix 240x and 80x run with HSM mode
+
+1. RTGtool was run with ```--output-mode annotate``` that generates the baseline.vcf.gz and calls.vcf.gz with SYNC tag to map the variants in base wth call VCF
+2. The script was run to add observed VAF (from calls.vcf.gz) to the baseline VCF and updated VCF was generated
+3. The script was run to count the TPs from baseline VCF for each expected VAF bin for observed VAF <= 0.15
+4. The script was run to count the TPs from baseline VCF for each expected VAF bin for all observed VAFs
+
