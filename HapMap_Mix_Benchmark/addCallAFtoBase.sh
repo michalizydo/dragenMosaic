@@ -1,3 +1,8 @@
+#!/bin/bash
+# This script takes the baseline.vcf.gz and calls.vcf.gz from the RTGtool output (when run with --output-mode annotate) and
+# generates an updated baseline VCF file (baseline.with_callAF.vcf.gz) with observed AF values on call VCF. The SYNC tag was 
+# used to compare the matching variants in both baseline and call VCF files.
+
 awk '
 BEGIN { FS=OFS="\t" }
 
