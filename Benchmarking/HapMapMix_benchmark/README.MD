@@ -114,6 +114,6 @@ DRAGEN runs were executed as per standard workflow.
 
 1. RTGtool was run with ```--output-mode annotate``` that generates the baseline.vcf.gz and calls.vcf.gz with SYNC tag to map the variants in base wth call VCF
 2. The script [addCallAFtoBase.sh](https://github.com/michalizydo/dragenMosaic/blob/main/HapMap_Mix_Benchmark/addCallAFtoBase.sh) was run to add observed VAF (from calls.vcf.gz) to the baseline VCF and updated VCF was generated
-3. The [countTPFromBaseWithCallAfLe15per.sh] script (https://github.com/michalizydo/dragenMosaic/blob/main/HapMap_Mix_Benchmark/countTPFromBaseWithCallAfLe15per.sh) was run to count the TPs from baseline VCF for each expected VAF bin for observed VAF <= 0.15
+3. The script [countTPFromBaseWithCallAfLe15per.sh](https://github.com/michalizydo/dragenMosaic/blob/main/HapMap_Mix_Benchmark/countTPFromBaseWithCallAfLe15per.sh) was run to count the TPs from baseline VCF for each expected VAF bin for observed VAF <= 0.15
 4. The script [countTPFromBaseWithCallAF.sh](https://github.com/michalizydo/dragenMosaic/blob/main/HapMap_Mix_Benchmark/countTPFromBaseWithCallAF.sh) was run to count the TPs from baseline VCF for each expected VAF bin for all observed VAFs
 
