@@ -33,4 +33,4 @@ Steps
 1. Intersect HG001, HG002 and HG005 GIAB high confidence BED regions
 2. Merge the VCFs and extract the bi-allelics only
 3. Generate the BED regions that exclude multi-allelic sites
-4. Extract the VCFs from the BED regions
+
