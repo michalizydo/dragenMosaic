@@ -77,7 +77,7 @@ Use this quickstart to get up and running.
    Once the script completes, you will have a set of benchmark files suitable for:
    - Mosaic / somatic variant calling evaluation
    - Comparing DRAGEN mosaic calls (or any other mosaic caller) against a curated benchmark
-   - Calculating metrics such as ```sensitivity```, ```precision```, and ``F-measure``` within the high-confidence regions of the GIAB samples
+   - Calculating metrics such as ```sensitivity```, ```precision```, and ```F-measure``` within the high-confidence regions of the GIAB samples
 
    Refer back to the README.md for:
    - Exact paths and file names of the generated benchmark ```VCF```s/```BED```s

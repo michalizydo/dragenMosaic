@@ -1,4 +1,6 @@
 #!/bin/bash
+# This script generates the HapMap mix benchmark set by combining the GIAB benchmark datasets for HG005, HG001 and HG002
+# The final benchmark VCF file contains the germline as well as mosaic variants. The mosaic variants are tagged at MOSAIC
 
 #Download the GIAB VCF and BED (skip these steps if already downlaoded)
 wget https://ftp-trace.ncbi.nlm.nih.gov/giab/ftp/release/NA12878_HG001/NISTv4.2.1/GRCh38/HG001_GRCh38_1_22_v4.2.1_benchmark.vcf.gz
@@ -25,6 +27,8 @@ HG002_vcf="HG002_GRCh38_1_22_v4.2.1_benchmark.vcf.gz"
 HG005_vcf="HG005_GRCh38_1_22_v4.2.1_benchmark.vcf.gz"
 
 # Intersect HG001, HG002 and HG005 GIAB high confidence BED regions
+bedtools intersect -a $HG001_bed -b $HG002_bed \
+   | bedtools intersect -a stdin -b $HG005_bed > GIAB_HG001_02_05.bed
 
 bedtools intersect -a $HG001_bed -b $HG002_bed \
    | bedtools intersect -a stdin -b $HG005_bed > GIAB_HG001_02_05.bed
@@ -43,5 +47,4 @@ bcftools merge $HG001_vcf $HG002_vcf $HG005_vcf | bcftools view -m3 -v snps,inde
 bedtools subtract -a GIAB_HG001_02_05.bed -b merged_HG001_02_05_multiallelic.vcf.gz > GIAB_highconfidence_HG001_02_05.bed
 
 # Extract the VCFs from the BED regions
-
-bcftools view -R GIAB_highconfidence_HG001_02_05.bed -Oz -o benchmark_HG001_02_05.vcf.gz merged_HG001_02_05_biallelic.vcf.gz --write-index
+# bcftools view -R GIAB_highconfidence_HG001_02_05.bed -Oz -o benchmark_HG001_02_05.vcf.gz merged_HG001_02_05_biallelic.vcf.gz --write-index
