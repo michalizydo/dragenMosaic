@@ -42,5 +42,4 @@ bcftools merge $HG001_vcf $HG002_vcf $HG005_vcf | bcftools view -m3 -v snps,inde
 bedtools subtract -a GIAB_HG001_02_05.bed -b merged_HG001_02_05_multiallelic.vcf.gz > GIAB_highconfidence_HG001_02_05.bed
 
 # Extract the VCFs from the BED regions
-
-bcftools view -R GIAB_highconfidence_HG001_02_05.bed -Oz -o benchmark_HG001_02_05.vcf.gz merged_HG001_02_05_biallelic.vcf.gz --write-index
+# bcftools view -R GIAB_highconfidence_HG001_02_05.bed -Oz -o benchmark_HG001_02_05.vcf.gz merged_HG001_02_05_biallelic.vcf.gz --write-index
