@@ -1,5 +1,5 @@
 ## Commands and scripts used to perform HapMapMix benchmark for
-**“Scalable and comprehensive somatic variant calling using DRAGEN”**
+**“Scalable and comprehensive mosaic variant calling using DRAGEN”**
 
 1. **Downsampling HapMapMix 240× BAM to 80× using Sambamba**
 
