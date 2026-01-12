@@ -1,5 +1,5 @@
 ## Commands and scripts used to perform HG002 benchmark for
-**“Scalable and comprehensive somatic variant calling using DRAGEN”**
+**“Scalable and comprehensive mosaic variant calling using DRAGEN”**
 
 1. **Downsampling HG002 500× BAM to 80× using Sambamba**
 
