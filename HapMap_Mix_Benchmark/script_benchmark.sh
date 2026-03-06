@@ -30,6 +30,9 @@ HG005_vcf="HG005_GRCh38_1_22_v4.2.1_benchmark.vcf.gz"
 bedtools intersect -a $HG001_bed -b $HG002_bed \
    | bedtools intersect -a stdin -b $HG005_bed > GIAB_HG001_02_05.bed
 
+bedtools intersect -a $HG001_bed -b $HG002_bed \
+   | bedtools intersect -a stdin -b $HG005_bed > GIAB_HG001_02_05.bed
+
 # Merge the VCFs and extract the bi_allelics only
 
 bcftools merge $HG001_vcf $HG002_vcf $HG005_vcf \
