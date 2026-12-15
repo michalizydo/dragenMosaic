@@ -8,7 +8,3 @@ We used the haplotype-resolved diploid assemblies to generate the personalized p
 ### DRAGEN calls (mosaic mode enabled)
 The DRAGEN (v4.4.1) was used to call both germline and mosaic variants using the personalized pangenome. 
 
-### Files and directories
-- generate_pangenome.cmd: commands used to generate personalized pangenome
-- run_DRAGEN.cmd: commands used to run DRAGEN
-- scripts: This directory contains all the scripts used for analysis
