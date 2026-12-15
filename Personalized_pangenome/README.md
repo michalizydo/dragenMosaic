@@ -9,7 +9,4 @@ We used the haplotype-resolved diploid assemblies to generate the personalized p
 - HG002 blood: Assemblies generated using PacBio HiFi sequences with [HiFiasm(v0.25.0-r726)](https://github.com/chhylp123/hifiasm) assembly tool
 - Blood tissues of three individuals from fertility clinic: Assemblies generated using PacBio HiFi sequences with HiFiasm
 
-### Files and directories
-- generate_pangenome.cmd: DRAGEN commands used for generating personalized pangenome
-- run_dragen_with_personalized_pangenome.cmd: DRAGEN commands to run DRAGEN with personalized pangenome
-- Scripts: This directory contains all the scripts used for evaluations of HG002 
+
