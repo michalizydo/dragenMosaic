@@ -1,15 +1,15 @@
 
-base="benchmark_HG001_02_05.vcf.gz"
-bed="GIAB_highconfidence_HG001_02_05.bed"
+base="benchmark_YUMC.vcf.gz"
+bed="benchmark_YUMC.bed"
 rtgtool="rtg"
 
-v1=$1
+v1="YUMC_<Tool>.vcf.gz"
 $rtgtool vcfeval \
 	--ref-overlap \
 	-b $base \
 	--bed-regions $bed \
 	-c $v1 \
-	-t /research/sedlazeck/mike/hapmap_hg002_realign/GRCh38.sdf \
+	-t GRCh38.sdf \
 	-o $2 \
 	--squash-ploidy\
 	
