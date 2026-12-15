@@ -2,7 +2,7 @@
 base="HG002_GRCh38_MosaicSNVv1.1.vcf.gz"
 bed="HG002_GRCh38_MosaicSNVv1.1.bed"
 rtgtool="rtg"
-v1=$1
+v1="HG002_cellLine_<Tool>.vcf.gz"
 $rtgtool vcfeval \
 	--ref-overlap \
 	-b $base \
