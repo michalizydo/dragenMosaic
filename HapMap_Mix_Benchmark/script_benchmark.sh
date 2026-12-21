@@ -37,9 +37,10 @@ bcftools merge $HG001_vcf $HG002_vcf $HG005_vcf \
    | python3 annotate.py \
    | bcftools view -Oz -o merged_HG001_02_05_biallelic.vcf.gz --write-index
 
+# Merge the VCFs and extract the multi_allelics only
 bcftools merge $HG001_vcf $HG002_vcf $HG005_vcf | bcftools view -m3 -v snps,indels -Oz -o merged_HG001_02_05_multiallelic.vcf.gz --write-index
 
-# Generate the BED regions that excludes multi-allelic sites
+# Generate the BED regions that exclude multi-allelic sites
 
 bedtools subtract -a GIAB_HG001_02_05.bed -b merged_HG001_02_05_multiallelic.vcf.gz > GIAB_highconfidence_HG001_02_05.bed
 
