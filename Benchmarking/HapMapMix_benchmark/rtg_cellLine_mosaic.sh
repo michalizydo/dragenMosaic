@@ -11,5 +11,5 @@ rtgtool vcfeval \
 	-c $call \
 	-t GRCh38.sdf \
 	-o $out \
-	--squash-ploidy\
+	--squash-ploidy
 	
