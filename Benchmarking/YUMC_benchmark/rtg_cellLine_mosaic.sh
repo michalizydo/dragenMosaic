@@ -1,15 +1,15 @@
 
 base="benchmark_YUMC.vcf.gz"
 bed="benchmark_YUMC.bed"
-rtgtool="rtg"
+call="YUMC_<Tool>.vcf.gz"
+out="<out_dir>"
 
-v1="YUMC_<Tool>.vcf.gz"
-$rtgtool vcfeval \
+rtgtool vcfeval \
 	--ref-overlap \
 	-b $base \
 	--bed-regions $bed \
-	-c $v1 \
+	-c $call \
 	-t GRCh38.sdf \
-	-o $2 \
-	--squash-ploidy\
+	-o $out \
+	--squash-ploidy
 	
