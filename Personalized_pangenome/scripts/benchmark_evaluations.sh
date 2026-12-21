@@ -1,14 +1,14 @@
 
 base="GIAB_HG002.vcf.gz"
 bed="GIAB_HG002.vcf.gz"
-rtgtool="rtg"
+call="HG002_<Reference>.vcf.gz"
+out="<out_dir">
 
-v1="HG002_<Reference>.vcf.gz"
 $rtgtool vcfeval \
 	--ref-overlap \
 	-b $base \
 	--bed-regions $bed \
-	-c $v1 \
+	-c $call \
 	-t GRCh38.sdf \
-	-o $2 \
+	-o $out \
 	--squash-ploidy\
