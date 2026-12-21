@@ -109,10 +109,10 @@ DRAGEN runs were executed as per standard workflow.
 
     ```bash
     rtgtool vcfeval --ref-overlap \
-    -b HG002_GRCh38_MosaicSNVv1.1.vcf.gz \
-    --bed-regions HG002_GRCh38_MosaicSNVv1.1.bed \
-    -c HG002_Tool_vcf.gz> \
-    -t grch38_genome_mainchrs_bwa.sdf \
-    -o <output_dir> \
-    --squash-ploidy
+       -b HG002_GRCh38_MosaicSNVv1.1.vcf.gz \
+       --bed-regions HG002_GRCh38_MosaicSNVv1.1.bed \
+       -c HG002_Tool_vcf.gz> \
+       -t grch38_genome_mainchrs_bwa.sdf \
+       -o <output_dir> \
+       --squash-ploidy
     ```
