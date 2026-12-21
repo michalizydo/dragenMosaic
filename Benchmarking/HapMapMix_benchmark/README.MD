@@ -107,7 +107,13 @@ DRAGEN runs were executed as per standard workflow.
 19. **RTGtools v3.12.1** was used to compare each caller’s results with the GIAB truthset:
 
     ```bash
-    rtgtool vcfeval --ref-overlap -b benchmark_HG001_02_05.vcf.gz --bed-regions GIAB_highconfidence_HG001_02_05.bed -c <input_vcf.gz> -t grch38_genome_mainchrs_bwa.sdf  -o <output_dir> --squash-ploidy
+    rtgtool vcfeval --ref-overlap \
+        -b benchmark_HG001_02_05.vcf.gz \
+        --bed-regions GIAB_highconfidence_HG001_02_05.bed \
+        -c <input_vcf.gz> \
+        -t grch38_genome_mainchrs_bwa.sdf \
+        -o <output_dir> \
+        --squash-ploidy
     ```
 
 ## VAF bin based MOSAIC call evaluations for HapMap Mix 240x and 80x run with HSM mode
